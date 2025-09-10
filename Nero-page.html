@@ -9,6 +9,7 @@
             text-decoration: none;
             text-shadow: 2px 4px 5px;
             color: rgb(0, 0, 0);
+            text-align: left;
         }
         .about{
             font-size: 22px;
@@ -33,7 +34,7 @@
         }
         .p{
             font-size: 40px;
-            margin-right:350px ;
+            margin-right:550px ;
             color: rgb(0, 0, 0);
             text-shadow: 2px 4px 5px;
         }
@@ -44,7 +45,7 @@
         }
         .nav a:hover {
             background-color: rgb(255, 251, 252);
-            color: white;
+            color: red;
         }
         .img{
             width: 100%;
@@ -61,6 +62,38 @@
 
         }
     </style>
+
+    <style>
+.abt h1{
+    text-align: center;
+}
+
+.abt .cont{
+    display: flex;
+    justify-content: space-around;
+}
+
+.abt .cont img{
+    border-radius: 10px;
+    margin: 10px;
+    width: 500px;
+    height: 250px;
+}
+
+.abt .cont button{
+    border: 1px solid red;
+}
+
+.abt .cont p{
+    text-align: justify;
+    line-height: 1.4rem;
+}
+
+hr{
+width:150px;
+border: 1px solid red;
+
+    </style>
 </head>
 <body>
     <nav class="nav">
@@ -74,7 +107,24 @@
         <div>
       <img src="brw.jpg" alt="black" class="img">
         </div>
-        <h1 class="words">Learn to code with HTML</h1>
+        <h1 class="words">Learn to do Art with Me</h1>
+    </main>
+    <main>
+        <!--about section-->
+        <div class="main abt">
+            <h1>About Art</h1>
+            <hr>
+            <div class="abt cont">
+                <img src="https://wallpapers.com/images/hd/red-white-and-black-abstract-t8asq5zielqlypuc.jpg" alt="">
+                  <p>Art is a skill sometimes given from birth or practiced. 
+                    <br> To be able to be good at it, you must practice with sketch drawings or youtube tutorials.
+                    <br> It may take some montgs or years , but it will soon get better the more you practice.
+                    <br> After your art gets better, that when ideas like creating a book story, comic shows,magazines,or Anime.
+                    <br> Thous art is a rare skill that people get and  use for their own benifit or enjoyment.
+                </p>
+                <button> Read more</button>
+            </div>
+        </div>
     </main>
 </body>
 </html>
